@@ -1,20 +1,20 @@
 {
-  "name": "protect_my_dir",
-  "package": "protect-my-dir",
-  "version": "1.0.0",
-  "title": "مكتبة protect_my_dir — مكتبة protect_my_dir للغة APL للغة APL",
-  "description": "مكتبة protect_my_dir للغة APL. كلمات عربية للغة APL تلف حزمة protect_my_dir.",
-  "entry": "protect_my_dir_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "protect-my-dir"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "protect_my_dir"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-protect_my_dir"
+ "name": "protect_my_dir",
+ "package": "protect-my-dir",
+ "version": "1.0.0",
+ "title": "مكتبة protect_my_dir للغة APL",
+ "description": "مكتبة protect_my_dir للغة APL. كلمات عربية للغة APL تلف حزمة protect_my_dir.",
+ "entry": "protect_my_dir_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "protect-my-dir"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "protect_my_dir"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-protect_my_dir"
 }
