@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة protect_my_dir للغة APL
 
 مكتبة protect_my_dir للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `protect_my_dir`.
